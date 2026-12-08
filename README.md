@@ -2,11 +2,11 @@
 
 An exploratory data analysis (EDA) of the classic Air Passengers dataset, examining long-term passenger growth, annual compounding rates, seasonal fluctuations, and monthly demand trends from January 1949 to December 1960.
 
-Overview
+## Overview
 
 This project analyzes 144 monthly observations of international airline passenger totals (in thousands) to uncover historical growth patterns and recurring seasonal behavior.
 
-Key Findings
+## Key Findings
 
 Sustained Long-Term Growth: Annual passenger volume rose from 1,520 in 1949 to 5,714 in 1960, representing +275.92% cumulative growth over the period.
 
@@ -14,7 +14,7 @@ Compound Annual Growth Rate (CAGR): Passenger demand grew at an 11-year CAGR of 
 
 Total Volume: Across the entire 12-year span, total cumulative passenger count reached 40,363.
 
-Summary Statistics:
+## Summary Statistics:
 
 Mean: 280.30 passengers/month
 
@@ -26,14 +26,14 @@ Range: 104 (November 1949) to 622 (July 1960)
 
 Multiplicative Seasonality: Traffic consistently peaks during mid-year summer months (Q3) and dips in late autumn/winter, with seasonal swings widening as overall volume grows.
 
-Project Structure
+## Project Structure
 
 ├── AirPassengers.csv                  # Input dataset (Month, #Passengers)
 ├── air_passengers_eda.ipynb           # Main Jupyter Notebook with EDA and visualizations
 └── README.md                          # Project documentation
 
 
-Visualizations Included
+## Visualizations Included
 
 Yearly Passenger Count (1949–1960): Annual aggregated totals showing steady, near-linear upward expansion.
 
