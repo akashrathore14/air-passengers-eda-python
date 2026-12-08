@@ -1,4 +1,4 @@
-Air Passengers Time-Series Exploratory Data Analysis (1949–1960)
+# Air Passengers Time-Series Exploratory Data Analysis (1949–1960)
 
 An exploratory data analysis (EDA) of the classic Air Passengers dataset, examining long-term passenger growth, annual compounding rates, seasonal fluctuations, and monthly demand trends from January 1949 to December 1960.
 
